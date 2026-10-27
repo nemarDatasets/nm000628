@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Patient native space as released (P##_electrode_locations.csv coord_x/y/z, mm); location = FreeSurfer label of the release."
+}

@@ -1,0 +1,5 @@
+{
+  "location": {
+    "Description": "Anatomical FreeSurfer parcellation label from the source electrode-location CSV; retained exactly as released."
+  }
+}

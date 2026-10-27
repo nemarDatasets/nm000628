@@ -1,0 +1,27 @@
+# SpeechTargets: brain-wide sEEG during single-word reading aloud (Verwoert et al. 2025, OSF ak3dp)
+
+Source: https://osf.io/ak3dp/ (licence: CC-BY-4.0); paper: https://doi.org/10.1101/2024.11.29.626019. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
+30 participants, 30 continuous runs, total 3.473 h. Arrays were written unchanged (float32
+BrainVision); units are not stated in the release (recorded as n/a; source numerical scale retained). Sampling rate 1024 Hz (Micromed), or derived from the
+released timestamps. Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
+The participants' voice recordings (P##_audio.npy, 48 kHz) are part of the OSF release but are NOT included here (voice is identifying).
+Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
+Verwoert 2022, and the Ottenhoff 2025 grasping release), see the hand-off notes.
+
+## Person overlap note (unresolved)
+The 30 participants (P01-P30) are from the Maastricht Herff-lab programme; the same people may appear in other Maastricht releases (e.g. the private NEMAR dataset nm000371, Verwoert 2022, and the Ottenhoff 2025 grasping release). Participant overlap is UNRESOLVED: do NOT count these 30 participants as 30 new people and do not pool subject counts without checking.
+The 66 screen-flagged auxiliary channel-runs (markers, pulse, SpO2 and one broadband DC-offset voltage channel) were resolved as auxiliary/DC-offset and are retained unchanged.
+
+## Ethics
+The primary paper's ethics/IRB approval and consent statement is not quoted here: it was not retrievable
+(bioRxiv fetch blocked, Europe PMC search service unavailable in late Oct 2026). No EthicsApprovals field is set;
+nothing is guessed.
+
+## Private NEMAR copy
+Private NEMAR copy of OSF project ak3dp (https://osf.io/ak3dp/), data of Verwoert M. et al. (2025) 'SpeechTargets: brain-wide sEEG during single-word reading aloud', Cell Reports 44(9) (Maastricht UMC+ / Kempenhaeghe, Herff lab): https://osf.io/ak3dp/. Do not publish.
+Licence / terms: CC-BY-4.0 (OSF project licence).
+Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
+
+## Who may use the data
+Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
+(https://osf.io/ak3dp/).

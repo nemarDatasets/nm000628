@@ -1,0 +1,36 @@
+{
+  "Name": "SpeechTargets: brain-wide sEEG during single-word reading aloud (Verwoert et al. 2025, OSF ak3dp)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Maxime Verwoert",
+    "Maarten C. Ottenhoff",
+    "Simon Tousseyn",
+    "Johannes P. van Dijk",
+    "Pieter L. Kubben",
+    "Christian Herff"
+  ],
+  "HowToAcknowledge": "Cite the paper and the OSF project listed in ReferencesAndLinks.",
+  "ReferencesAndLinks": [
+    "https://osf.io/ak3dp/",
+    "https://doi.org/10.1101/2024.11.29.626019",
+    "Verwoert et al. (2025) Cell Reports 44(9)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/ak3dp/"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_herff.py",
+      "Description": "find9 literature lane (speechtargets): numpy arrays -> continuous BrainVision"
+    },
+    {
+      "Name": "dep1027herff_stage.py",
+      "Description": "Packaging of the find9 literature-lane BIDS conversion as a private NEMAR copy (README/licence text only; data files unchanged)."
+    }
+  ],
+  "Acknowledgements": "Private NEMAR copy of OSF project ak3dp (https://osf.io/ak3dp/), data of Verwoert M. et al. (2025) 'SpeechTargets: brain-wide sEEG during single-word reading aloud', Cell Reports 44(9) (Maastricht UMC+ / Kempenhaeghe, Herff lab). Not to be published."
+}

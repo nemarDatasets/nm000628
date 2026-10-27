@@ -1,0 +1,17 @@
+{
+  "rt_all": true,
+  "n_runs_report": 30,
+  "hours_report": 3.472548556857639,
+  "union_hours": null,
+  "new_subjects": null,
+  "new_union_hours": null,
+  "new_file_hours": null,
+  "n_subjects": 30,
+  "n_recordings": 30,
+  "recording_types": [
+    "continuous"
+  ],
+  "dropped_work_files": [],
+  "source_draft": "work/find9/lit/herff-speechtargets/bids_draft",
+  "staged_by": "harness/dep1027herff_stage.py"
+}
