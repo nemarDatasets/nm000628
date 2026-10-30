@@ -25,3 +25,11 @@ Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording
 ## Who may use the data
 Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://osf.io/ak3dp/).
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- **P01-P10 = Verwoert 2022 (count once):** participants P01-P10 are participants sub-01..sub-10 of Verwoert et al. 2022
+  (SingleWordProductionDutch-iBIDS, OSF nrgx6; NEMAR nm000371): the same sessions, sample-identical with identical word onsets
+  (Julien Gadonneix's comparison; S6 check of P01: 1024 Hz, 300.30 s vs 300.30 s, same word sequence starting `helft`; 130 vs 127
+  channels). Count these 10 people and their hours once. The participants may also overlap those of nm000479, nm000516 and nm000626
+  (different tasks, same programme); unresolved.
