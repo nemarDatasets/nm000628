@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "SpeechTargets: brain-wide stereo-EEG during single-word reading aloud",
+  "description": "Stereo-EEG recordings from 30 epilepsy patients performing single-word reading aloud, totaling about 3.5 hours of continuous data sampled at 1024 Hz. The dataset supports brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses, extending beyond the motor cortex. Events are provided as run-length encoded label/marker arrays. Participant voice recordings are excluded because they are identifying.",
+  "methods_description": "Stereo-EEG was recorded with a Micromed system at 1024 Hz while participants read single words aloud. Data are stored as continuous float32 BrainVision files, with events derived from per-sample label/marker arrays and run-length encoded as onset, duration and label. Auxiliary channels (markers, pulse, SpO2, DC-offset voltage) are retained.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maxime Verwoert": {
       "orcid": "0000-0002-7581-2850"
@@ -21,6 +26,28 @@
       "orcid": "0000-0002-5610-2618"
     }
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "reading aloud"
+    },
+    {
+      "term": "single-word production"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1101/2024.11.29.626019",
@@ -36,50 +63,30 @@
       "identifier": "https://nemar.org/dataset/nm000628",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.celrep.2025.116241",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "SpeechTargets: brain-wide stereo-EEG during single-word reading aloud",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "5.49 GB (61 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Stereo-EEG (sEEG) recordings from 30 participants performing single-word reading aloud, collected to evaluate brain-wide candidate target locations for intracranial speech neuroprostheses. The dataset contains about 3.5 hours of continuous recordings sampled at 1024 Hz, with per-sample event markers run-length encoded into onsets, durations and labels. Participant voice recordings are excluded because they are identifying.",
-  "methods_description": "Continuous sEEG was recorded with a Micromed system at 1024 Hz while participants read single words aloud. The release arrays were converted unchanged to float32 BrainVision format, and event labels were run-length encoded.",
-  "keywords": [
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "speech neuroprosthesis"
-    },
-    {
-      "term": "speech production"
-    },
-    {
-      "term": "reading aloud"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "2e1ba0d2cbc52d8f4f6037d5ab2ac2322b2be369dbe8fbb25fc60cf513a52a24"
+  "source_hash": "6fea43ac98448220a07e03933be0e18b80c96f75e3550b7384313ca1e0a591e3"
 }
