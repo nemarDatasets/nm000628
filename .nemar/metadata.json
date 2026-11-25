@@ -38,7 +38,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "SpeechTargets: brain-wide sEEG during single-word reading aloud (Verwoert et al. 2025, OSF ak3dp)",
+  "title": "SpeechTargets: brain-wide stereo-EEG during single-word reading aloud",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
