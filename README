@@ -17,13 +17,12 @@ The primary paper's ethics/IRB approval and consent statement is not quoted here
 (bioRxiv fetch blocked, Europe PMC search service unavailable in late Oct 2026). No EthicsApprovals field is set;
 nothing is guessed.
 
-## Private NEMAR copy
-Private NEMAR copy of OSF project ak3dp (https://osf.io/ak3dp/), data of Verwoert M. et al. (2025) 'SpeechTargets: brain-wide sEEG during single-word reading aloud', Cell Reports 44(9) (Maastricht UMC+ / Kempenhaeghe, Herff lab): https://osf.io/ak3dp/. Do not publish.
+## Source and provenance
+NEMAR BIDS release of OSF project ak3dp (https://osf.io/ak3dp/), data of Verwoert M. et al. (2025) 'SpeechTargets: brain-wide sEEG during single-word reading aloud', Cell Reports 44(9) (Maastricht UMC+ / Kempenhaeghe, Herff lab): https://osf.io/ak3dp/.
 Licence / terms: CC-BY-4.0 (OSF project licence).
 Dates in `code/` and `sourcedata/` text (archive/converter stamps, not recording dates) have the day set to 01.
 
 ## Who may use the data
-Access is limited to the depositor and this dataset's NEMAR collaborators. Everyone else should obtain the data from the source
 (https://osf.io/ak3dp/).
 
 ## Review notes (Julien Gadonneix report, Oct 2026)
