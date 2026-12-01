@@ -1,3 +1,8 @@
+1.0.2 2026-12-01
+  - dataset_description.json: removed the not-for-publication wording from the conversion description and Acknowledgements; this NEMAR copy of OSF project ak3dp is the public release.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
 

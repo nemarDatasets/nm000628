@@ -1,4 +1,4 @@
-# SpeechTargets: brain-wide sEEG during single-word reading aloud (Verwoert et al. 2025, OSF ak3dp)
+# SpeechTargets: brain-wide stereo-EEG during single-word reading aloud
 
 Source: https://osf.io/ak3dp/ (licence: CC-BY-4.0); paper: https://doi.org/10.1101/2024.11.29.626019. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
 30 participants, 30 continuous runs, total 3.473 h. Arrays were written unchanged (float32
