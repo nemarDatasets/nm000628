@@ -2,7 +2,7 @@
 
 ## Overview
 
-BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE `float32`) conversion of the **SpeechTargets** stereotactic electroencephalography (sEEG) dataset (`https://osf.io/ak3dp/`, `doi:10.17605/osf.io/ak3dp`, licensed under `CC-BY-4.0`) accompanying Verwoert, Ottenhoff, Tousseyn, van Dijk, Kubben, and Herff (2025, *Cell Reports*, 44(9), 116241, `https://doi.org/10.1016/j.celrep.2025.116241`). Analysis code published by the authors is archived at `https://doi.org/10.5281/zenodo.16794537`.
+BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: raw`, BrainVision IEEE `float32`) conversion of the **SpeechTargets** stereotactic electroencephalography (sEEG) dataset (`https://osf.io/ak3dp/`, `doi:10.17605/osf.io/ak3dp`, licensed under `CC-BY-4.0`) accompanying Verwoert, Ottenhoff, Tousseyn, van Dijk, Kubben, and Herff (2025, *Cell Reports*, 44(9), 116241, `https://doi.org/10.1016/j.celrep.2025.116241`).
 
 ## Citation
 

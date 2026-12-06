@@ -16,7 +16,6 @@
     "https://osf.io/ak3dp/",
     "https://doi.org/10.17605/osf.io/ak3dp",
     "https://doi.org/10.1016/j.celrep.2025.116241",
-    "https://doi.org/10.5281/zenodo.16794537",
     "https://doi.org/10.1038/s41597-022-01542-9"
   ],
   "SourceDatasets": [
@@ -32,7 +31,7 @@
     }
   ],
   "Acknowledgements": "BIDS-iEEG conversion of the SpeechTargets dataset (OSF project ak3dp, https://doi.org/10.17605/osf.io/ak3dp) collected at Maastricht University Medical Center and Epilepsy Center Kempenhaeghe.",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "All participants joined the study voluntarily and signed written informed consent. The study has been approved by the Institutional Review Boards of both Maastricht Unviversity (METC 2018-0451) and Epilepsy Center Kempenhaeghe."
   ]

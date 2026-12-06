@@ -1,3 +1,7 @@
+1.0.4 2026-12-06
+  - Removed non-dataset external code DOI from ReferencesAndLinks and README so license verification resolves directly against the OSF ak3dp dataset record (doi:10.17605/osf.io/ak3dp, CC-BY-4.0).
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-06
   - Updated README and dataset_description.json EthicsApprovals to match the verbatim Maastricht University (METC 2018-0451) and Epilepsy Center Kempenhaeghe IRB approval and written informed consent statement from Verwoert et al. (2025, Cell Reports 44(9):116241, doi:10.1016/j.celrep.2025.116241).
   - Replaced internal hand-off notes and cross-deposit IDs in README, CHANGES, and code/ with a public-facing description of the three Dutch reading-aloud tasks (P01-P10 unique words, P11-P20 repeated words, P21-P30 unique sentences), Micromed SD LTM acquisition, included BIDS files (removing nonexistent sourcedata/ references), CC-BY-4.0 data-use terms, and explicit omission of identifying 48 kHz voice audio (P##_audio.npy).
