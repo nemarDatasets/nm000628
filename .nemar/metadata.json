@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SpeechTargets: brain-wide stereo-EEG during single-word reading aloud",
+  "title": "SpeechTargets (Verwoert et al., 2025)",
   "description": "SpeechTargets is a BIDS-iEEG conversion of a stereotactic EEG (sEEG) dataset from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. It contains about 3.5 hours of continuous recordings from 3,249 intracranial contacts distributed across the brain. The data were collected to evaluate candidate brain-wide target locations for intracranial speech neuroprostheses.",
   "methods_description": "Native Dutch-speaking patients with medication-resistant epilepsy read 100 Dutch stimuli aloud from a screen: unique words (P01-P10), repeated locked-in-relevant words (P11-P20), or unique sentences (P21-P30). sEEG was recorded with Micromed SD LTM amplifiers from Dixi Microdeep depth electrodes at 1024 Hz, referenced to a white-matter contact. Stimulus labels were run-length encoded into events files, and native-space electrode coordinates with anatomical labels were included.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Maxime Verwoert": {
       "orcid": "0000-0002-7581-2850"

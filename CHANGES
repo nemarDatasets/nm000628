@@ -1,3 +1,9 @@
+1.0.5 2026-12-06
+  - Set DatasetType to 'derivative' in dataset_description.json and README, documenting the upstream authors' 2048 -> 1024 Hz downsampling separately from BIDS packaging in GeneratedBy.
+  - Updated Name to 'SpeechTargets (Verwoert et al., 2025)' and aligned TaskDescription and Instructions across all 30 *_ieeg.json sidecars with each cohort's task (P01-P10 unique words, P11-P20 repeated words, P21-P30 unique sentences).
+  - Updated README with exact committed counts (3,343 SEEG channels out of 3,439 total channels including 60 TRIG, 30 ECG, and 6 MISC; 3,807 coordinate rows in *_electrodes.tsv), removed internal staging summary code/summary.json, and cleaned code/convert_herff.py.
+  - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
+
 1.0.4 2026-12-06
   - Removed non-dataset external code DOI from ReferencesAndLinks and README so license verification resolves directly against the OSF ak3dp dataset record (doi:10.17605/osf.io/ak3dp, CC-BY-4.0).
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).

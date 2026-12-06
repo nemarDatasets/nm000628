@@ -16,8 +16,8 @@
   "iEEGReference": "white matter contact (WMR) selected by the treating neurologist",
   "iEEGGround": "n/a",
   "ElectricalStimulation": false,
-  "TaskDescription": "Read aloud single Dutch words shown on a screen (Verwoert et al. 2025, SpeechTargets); events = per-sample stimulus labels of the release, run-length encoded.",
-  "Instructions": "Read the word aloud.",
+  "TaskDescription": "Read aloud 20 Dutch words relevant to locked-in communication presented in random order across 5 blocks (100 trials; Verwoert et al., 2025, SpeechTargets); events are run-length-encoded per-sample stimulus labels.",
+  "Instructions": "Read the displayed Dutch word aloud.",
   "Manufacturer": "Micromed",
   "ManufacturersModelName": "SD LTM",
   "InstitutionName": "Maastricht University Medical Center and Epilepsy Center Kempenhaeghe"

@@ -28,13 +28,13 @@ CFG = {
     "insularerror": dict(node="wqsgr", slug="herff-insularerror", task="bciclosedloop",
                          keep=r"(ClosedLoop/CL_P\d\d_(rawEEG|labels|channels)\.npy|ErrorCorrection/CL_P\d\d_error_(rawEEG|labels|channels)\.npy|electrode_locations_P\d\d\.csv)$"),
 }[MODE]
-D = f"{R}/work/find9/lit/{CFG['slug']}"; F = f"{D}/files"; OUT = f"{D}/bids_draft"
+D = f"{R}/{CFG['slug']}"; F = f"{D}/files"; OUT = f"{D}/bids_draft"
 
 
 def get(u):
     for i in range(5):
         try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "find9-lit"}), timeout=60))
+            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "speechtargets-bids"}), timeout=60))
         except Exception:
             time.sleep(10 * (i + 1))
     raise RuntimeError(u)
@@ -66,7 +66,7 @@ def fetch_all():
         if os.path.exists(p) and os.path.getsize(p) == s: return n
         for i in range(6):
             try:
-                with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "find9-lit"}), timeout=600) as r, open(p + ".part", "wb") as o:
+                with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "speechtargets-bids"}), timeout=600) as r, open(p + ".part", "wb") as o:
                     shutil.copyfileobj(r, o, 16 << 20)
                 os.replace(p + ".part", p)
                 if os.path.getsize(p) == s: return n
@@ -104,11 +104,11 @@ def rle(labels, fs, skip=("", "nan", "None")):
 
 def write_run(sub, ent, x, fs, names, events, extra_json, desc_ch="contact label as released"):
     d = f"{OUT}/{sub}/ieeg"; os.makedirs(d, exist_ok=True)
-    back = write_brainvision(d, ent + "_ieeg", x, fs, names, x.shape[1], 1, unit="uV", comment=f"{CFG['node']} {ent}", tool="find9-lit")
+    back = write_brainvision(d, ent + "_ieeg", x, fs, names, x.shape[1], 1, unit="n/a", comment=f"{CFG['node']} {ent}", tool="speechtargets-bids")
     rt = float(np.max(np.abs(back.astype(np.float64) - x.astype(np.float32).astype(np.float64))))
     del back
     wtsv(f"{d}/{ent}_channels.tsv", ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "status", "description"],
-         [[n, "SEEG", "uV", "n/a", "n/a", fs, "good", desc_ch + "; units assumed uV (not stated)"] for n in names])
+         [[n, "SEEG", "n/a", "n/a", "n/a", fs, "good", desc_ch] for n in names])
     if events:
         wtsv(f"{d}/{ent}_events.tsv", ["onset", "duration", "trial_type", "sample"], events)
     j = {"TaskName": CFG["task"], "SamplingFrequency": fs, "PowerLineFrequency": 50, "SoftwareFilters": "n/a", "RecordingType": "continuous",
@@ -241,19 +241,18 @@ def main():
     wtsv(f"{OUT}/participants.tsv", ["participant_id", "species", "source_id", "n_channels", "duration_s"], parts)
     wjson(f"{OUT}/participants.json", {"species": {"Description": "species"}, "source_id": {"Description": "participant code of the release (P##)"},
                                        "n_channels": {"Description": "channels"}, "duration_s": {"Description": "recording length", "Units": "s"}})
-    wjson(f"{OUT}/dataset_description.json", {"Name": title, "BIDSVersion": "1.10.0", "DatasetType": "raw", "License": lic, "Authors": authors,
+    wjson(f"{OUT}/dataset_description.json", {"Name": title, "BIDSVersion": "1.10.0", "DatasetType": "derivative", "License": lic, "Authors": authors,
           "HowToAcknowledge": "Cite the paper and the OSF project listed in ReferencesAndLinks.", "ReferencesAndLinks": refs,
-          "SourceDatasets": [{"URL": refs[0]}], "GeneratedBy": [{"Name": "convert_herff.py", "Description": f"find9 literature lane ({MODE}): numpy arrays -> continuous BrainVision"}]})
+          "SourceDatasets": [{"URL": refs[0]}], "GeneratedBy": [{"Name": "convert_herff.py", "Description": f"BIDS-iEEG conversion ({MODE}): numpy arrays -> continuous BrainVision"}]})
     tot_h = sum(r["file_s"] for r in rep["runs"]) / 3600
     open(f"{OUT}/README", "w").write(f"""# {title}
 
 Source: {refs[0]} (licence: {lic}); paper: {refs[1]}. Maastricht UMC+ / Kempenhaeghe stereo-EEG (Herff lab).
 {len(parts)} participants, {len(rep['runs'])} continuous runs, total {tot_h:.3f} h. Arrays were written unchanged (float32
-BrainVision); units are not stated in the release (written as uV). Sampling rate 1024 Hz (Micromed), or derived from the
+BrainVision); units are not stated in the release (recorded as n/a). Sampling rate 1024 Hz (Micromed), or derived from the
 released timestamps. Events are the release's per-sample label/marker arrays, run-length encoded (onset, duration, label).
 {readme_extra}
-Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (e.g. NEMAR nm000371,
-Verwoert 2022, and the Ottenhoff 2025 grasping release), see the hand-off notes.
+Participant codes (P##) are the release's; the same people may appear in other Maastricht releases (see Verwoert et al., 2022, doi:10.1038/s41597-022-01542-9, for P01-P10).
 """)
     open(f"{OUT}/.bidsignore", "w").write("code/\n")
     os.makedirs(f"{OUT}/code", exist_ok=True); shutil.copyfile(os.path.abspath(__file__), f"{OUT}/code/convert_herff.py")
