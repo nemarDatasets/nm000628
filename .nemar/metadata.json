@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpeechTargets: brain-wide stereo-EEG during single-word reading aloud",
-  "description": "Stereo-EEG recordings from 30 epilepsy patients performing a single-word reading-aloud task, acquired to evaluate brain-wide candidate target locations for intracranial speech neuroprostheses. The dataset comprises 30 continuous runs (about 3.5 hours) sampled at 1024 Hz, with events derived from per-sample label/marker arrays. Participant voice recordings are excluded because they are identifying.",
-  "methods_description": "Stereo-EEG was recorded with a Micromed system at 1024 Hz while participants read single words aloud. Continuous data were converted to BrainVision format (float32), and per-sample markers were run-length encoded into onset, duration and label events. Audio recordings were not included.",
+  "description": "Stereotactic EEG (sEEG) recordings from 30 native Dutch-speaking patients undergoing clinical monitoring for medication-resistant epilepsy, who read Dutch words or sentences aloud. The dataset comprises about 3.5 hours of recordings across 3,249 intracranial contacts with brain-wide coverage. It was collected to evaluate candidate target locations beyond the motor cortex for intracranial speech neuroprostheses. This is a BIDS-iEEG conversion of the SpeechTargets OSF release, with voice audio omitted to protect participant privacy.",
+  "methods_description": "Neural signals were recorded at 1024 Hz with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes (5-19 shafts per patient), referenced to a white-matter contact. Participants read 100 Dutch stimuli aloud from a screen: unique words (P01-P10), repeated words relevant to locked-in communication (P11-P20), or unique sentences (P21-P30). Each trial was followed by a 1 s rest. Stimulus labels were run-length encoded into events files, and native-space electrode coordinates were converted to BIDS electrodes files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,14 +46,12 @@
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.1101/2024.11.29.626019",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
     {
       "identifier": "https://github.com/nemarDatasets/nm000628",
       "identifier_type": "URL",
@@ -68,6 +66,26 @@
       "identifier": "10.1016/j.celrep.2025.116241",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/osf.io/ak3dp",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.16794537",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1038/s41597-022-01542-9",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.17605/osf.io/nrgx6",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -88,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "80a647dc9af3b09309840d0e9cf2c88dd812dd823e631424afea7b352cc1bc58"
+  "source_hash": "4ad61e82a2c9e0c869676045427e831f3fa0c58b2032b47cdaa47b6d35302403"
 }
