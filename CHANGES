@@ -1,3 +1,9 @@
+1.0.3 2026-12-06
+  - Updated README and dataset_description.json EthicsApprovals to match the verbatim Maastricht University (METC 2018-0451) and Epilepsy Center Kempenhaeghe IRB approval and written informed consent statement from Verwoert et al. (2025, Cell Reports 44(9):116241, doi:10.1016/j.celrep.2025.116241).
+  - Replaced internal hand-off notes and cross-deposit IDs in README, CHANGES, and code/ with a public-facing description of the three Dutch reading-aloud tasks (P01-P10 unique words, P11-P20 repeated words, P21-P30 unique sentences), Micromed SD LTM acquisition, included BIDS files (removing nonexistent sourcedata/ references), CC-BY-4.0 data-use terms, and explicit omission of identifying 48 kHz voice audio (P##_audio.npy).
+  - Added minted OSF DOI 10.17605/osf.io/ak3dp to SourceDatasets, added LICENSE, and recorded Micromed SD LTM hardware and white-matter reference in all 30 *_ieeg.json sidecars.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-01
   - dataset_description.json: removed the not-for-publication wording from the conversion description and Acknowledgements; this NEMAR copy of OSF project ak3dp is the public release.
   - No data file changed.
@@ -5,6 +11,3 @@
 
 1.0.1 2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
-
-Unreleased (Oct 2026, review of Julien Gadonneix's 29 Oct 2026 report)
-  - README: P01-P10 are Verwoert 2022 sub-01..10 (nm000371).

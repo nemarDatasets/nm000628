@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""find9 lit lane: Maastricht/Kempenhaeghe sEEG releases of the Herff lab (neuralinterfacinglab) -> private BIDS-iEEG drafts.
+"""Converter: Maastricht/Kempenhaeghe sEEG releases of the Herff lab (neuralinterfacinglab) -> BIDS-iEEG conversion.
 Run INSIDE a Voyager Job (downloads first, anonymous OSF). NO upload.
 usage: convert_herff.py speechtargets|uninformed|insularerror
 
@@ -18,7 +18,7 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bv import wtsv, wjson, write_brainvision, signal_test, NumpyOnly, pickle_globals, ALLOWED_GLOBALS
 
-R = "/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261001"
+R = "<workspace>"
 MODE = sys.argv[1]
 CFG = {
     "speechtargets": dict(node="ak3dp", slug="herff-speechtargets", task="wordproduction",

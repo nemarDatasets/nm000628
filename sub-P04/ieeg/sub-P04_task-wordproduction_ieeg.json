@@ -13,9 +13,12 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 2,
-  "iEEGReference": "as released (see paper)",
+  "iEEGReference": "white matter contact (WMR) selected by the treating neurologist",
   "iEEGGround": "n/a",
   "ElectricalStimulation": false,
   "TaskDescription": "Read aloud single Dutch words shown on a screen (Verwoert et al. 2025, SpeechTargets); events = per-sample stimulus labels of the release, run-length encoded.",
-  "Instructions": "Read the word aloud."
+  "Instructions": "Read the word aloud.",
+  "Manufacturer": "Micromed",
+  "ManufacturersModelName": "SD LTM",
+  "InstitutionName": "Maastricht University Medical Center and Epilepsy Center Kempenhaeghe"
 }
