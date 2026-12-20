@@ -1,0 +1,12 @@
+{
+  "species": {
+    "Description": "species"
+  },
+  "n_channels": {
+    "Description": "channels"
+  },
+  "duration_s": {
+    "Description": "recording length",
+    "Units": "s"
+  }
+}
