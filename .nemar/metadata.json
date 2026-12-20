@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SpeechTargets (Verwoert et al., 2025)",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains recordings from 30 native Dutch-speaking epilepsy patients who read words or sentences aloud during clinical sEEG monitoring. The data accompany a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. Signals were downsampled to 1024 Hz upstream, and electrode coordinates and anatomical labels are provided. Voice audio is omitted for privacy.",
-  "methods_description": "Clinical Micromed SD LTM amplifiers recorded sEEG at 2048 Hz from Dixi Medical Microdeep depth electrodes. The signals were referenced to a white-matter contact and downsampled to 1024 Hz upstream. Participants read 100 Dutch words or sentences aloud from a screen, with each trial followed by a 1-s rest. Stimulus labels were run-length encoded into events files, and the recordings were converted to BrainVision float32 BIDS-iEEG.",
+  "title": "SpeechTargets",
+  "description": "A derivative BIDS-iEEG conversion of the SpeechTargets stereotactic EEG (sEEG) dataset, containing recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. Recordings were downsampled to 1024 Hz and total about 3.5 hours across more than 3,300 sEEG channels, with native-space electrode coordinates and anatomical labels. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses.",
+  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes, referenced to a white-matter contact. Participants read 100 Dutch words or sentences aloud from a screen, and each trial was followed by a 1-s rest. Recordings were acquired at 2048 Hz and downsampled to 1024 Hz upstream. They were then converted to BrainVision float32 BIDS-iEEG, with stimulus labels run-length encoded into events files. Voice audio was omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,12 +40,12 @@
       "term": "speech neuroprosthesis"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    },
-    {
-      "term": "reading aloud"
     }
   ],
   "related_identifiers": [
@@ -98,5 +98,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6c73c3f2e2f90f5fd58da4854c9789987ef33d6fcb1365cec54a5eeca1c648ab"
+  "source_hash": "54db1918f62a074a6bf2f9d1844b63f9377de405f3bc83a08b2a99606396ee55"
 }
