@@ -1,5 +1,5 @@
 {
-  "Name": "SpeechTargets",
+  "Name": "Dataset of Speech Production in intracranial Electroencephalography",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -21,7 +21,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17605/osf.io/ak3dp",
-      "URL": "https://osf.io/ak3dp/"
+      "URL": "https://osf.io/ak3dp/",
+      "Version": "1.0"
     }
   ],
   "GeneratedBy": [

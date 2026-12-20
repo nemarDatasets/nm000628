@@ -1,31 +1,31 @@
-participant_id	species	source_id	n_channels	duration_s
-sub-P01	homo sapiens	P01	130	300.3
-sub-P02	homo sapiens	P02	130	300.31
-sub-P03	homo sapiens	P03	133	300.32
-sub-P04	homo sapiens	P04	128	300.31
-sub-P05	homo sapiens	P05	63	300.29
-sub-P06	homo sapiens	P06	133	300.38
-sub-P07	homo sapiens	P07	130	300.37
-sub-P08	homo sapiens	P08	127	300.37
-sub-P09	homo sapiens	P09	125	300.39
-sub-P10	homo sapiens	P10	125	285.06
-sub-P11	homo sapiens	P11	130	302.07
-sub-P12	homo sapiens	P12	60	302.06
-sub-P13	homo sapiens	P13	97	302.0
-sub-P14	homo sapiens	P14	130	301.94
-sub-P15	homo sapiens	P15	127	301.65
-sub-P16	homo sapiens	P16	93	301.63
-sub-P17	homo sapiens	P17	68	301.94
-sub-P18	homo sapiens	P18	130	301.58
-sub-P19	homo sapiens	P19	124	301.93
-sub-P20	homo sapiens	P20	130	301.73
-sub-P21	homo sapiens	P21	110	500.46
-sub-P22	homo sapiens	P22	114	600.42
-sub-P23	homo sapiens	P23	130	1200.43
-sub-P24	homo sapiens	P24	130	600.45
-sub-P25	homo sapiens	P25	118	500.62
-sub-P26	homo sapiens	P26	90	500.6
-sub-P27	homo sapiens	P27	130	606.78
-sub-P28	homo sapiens	P28	90	553.18
-sub-P29	homo sapiens	P29	84	681.53
-sub-P30	homo sapiens	P30	130	750.08
+participant_id	species	n_channels	duration_s
+sub-P01	homo sapiens	130	300.3
+sub-P02	homo sapiens	130	300.31
+sub-P03	homo sapiens	133	300.32
+sub-P04	homo sapiens	128	300.31
+sub-P05	homo sapiens	63	300.29
+sub-P06	homo sapiens	133	300.38
+sub-P07	homo sapiens	130	300.37
+sub-P08	homo sapiens	127	300.37
+sub-P09	homo sapiens	125	300.39
+sub-P10	homo sapiens	125	285.06
+sub-P11	homo sapiens	130	302.07
+sub-P12	homo sapiens	60	302.06
+sub-P13	homo sapiens	97	302.0
+sub-P14	homo sapiens	130	301.94
+sub-P15	homo sapiens	127	301.65
+sub-P16	homo sapiens	93	301.63
+sub-P17	homo sapiens	68	301.94
+sub-P18	homo sapiens	130	301.58
+sub-P19	homo sapiens	124	301.93
+sub-P20	homo sapiens	130	301.73
+sub-P21	homo sapiens	110	500.46
+sub-P22	homo sapiens	114	600.42
+sub-P23	homo sapiens	130	1200.43
+sub-P24	homo sapiens	130	600.45
+sub-P25	homo sapiens	118	500.62
+sub-P26	homo sapiens	90	500.6
+sub-P27	homo sapiens	130	606.78
+sub-P28	homo sapiens	90	553.18
+sub-P29	homo sapiens	84	681.53
+sub-P30	homo sapiens	130	750.08
