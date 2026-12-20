@@ -1,5 +1,5 @@
 {
-  "Name": "SpeechTargets (Verwoert et al., 2025)",
+  "Name": "SpeechTargets",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
