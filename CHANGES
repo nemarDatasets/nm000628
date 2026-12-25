@@ -2,6 +2,7 @@
   - Restored the dataset Name and README heading to SpeechTargets, the title of the OSF source deposit.
   - Recorded the OSF last-modified date as the SourceDatasets Version and added a Source section to the README, because OSF assigns the project no version number.
   - Added the official CC-BY-4.0 LICENSE text and completed the column descriptions in participants.json.
+  - Stated in the README that sub-P01 to sub-P10 are also in the published NEMAR dataset of the earlier 10-participant release.
   - No recording changed.
 
 1.0.5	2026-12-06
