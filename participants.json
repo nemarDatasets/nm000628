@@ -1,12 +1,15 @@
 {
+  "participant_id": {
+    "Description": "BIDS participant label; P01-P30 are the participant numbers used in the OSF SpeechTargets release."
+  },
   "species": {
-    "Description": "species"
+    "Description": "Species of the participant."
   },
   "n_channels": {
-    "Description": "channels"
+    "Description": "Number of channels in the participant's iEEG recording, including trigger, ECG and miscellaneous channels."
   },
   "duration_s": {
-    "Description": "recording length",
+    "Description": "Duration of the participant's iEEG recording.",
     "Units": "s"
   }
 }

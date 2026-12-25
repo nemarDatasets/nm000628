@@ -1,4 +1,4 @@
-# Dataset of Speech Production in intracranial Electroencephalography
+# SpeechTargets
 
 ## Overview
 
@@ -8,6 +8,12 @@ Derivative BIDS-iEEG (`BIDS 1.10.0`, `DatasetType: derivative`, BrainVision IEEE
 
 - **Dataset (`SourceDatasets`):** Maxime Verwoert and Christian Herff (2025). *SpeechTargets*. Open Science Framework, `https://doi.org/10.17605/osf.io/ak3dp` (https://osf.io/ak3dp/).
 - **Primary publication:** Maxime Verwoert, Maarten C. Ottenhoff, Simon Tousseyn, Johannes P. van Dijk, Pieter L. Kubben, and Christian Herff (2025). Moving beyond the motor cortex: A brain-wide evaluation of target locations for intracranial speech neuroprostheses. *Cell Reports*, 44(9), 116241. `https://doi.org/10.1016/j.celrep.2025.116241`.
+
+## Source
+
+- URL: https://osf.io/ak3dp/
+- DOI: https://doi.org/10.17605/osf.io/ak3dp
+- Version: OSF assigns this project no version number, so `SourceDatasets` records the project's last-modified date, `2026-09-03`.
 
 ## Cohort, reading-aloud tasks, and included files
 
