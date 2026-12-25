@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Converter: Maastricht/Kempenhaeghe sEEG releases of the Herff lab (neuralinterfacinglab) -> BIDS-iEEG conversion.
-Run INSIDE a Voyager Job (downloads first, anonymous OSF). NO upload.
+Downloads the source files from OSF first, then converts them.
 usage: convert_herff.py speechtargets|uninformed|insularerror
 
 speechtargets  OSF ak3dp, Verwoert et al. 2025 Cell Reports 44(9) (bioRxiv 10.1101/2024.11.29.626019), CC-BY 4.0:
