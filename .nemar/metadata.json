@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpeechTargets",
-  "description": "A derivative BIDS-iEEG conversion of the SpeechTargets dataset, containing stereotactic EEG recordings from 30 native Dutch-speaking epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. The recordings were downsampled to 1024 Hz and cover about 3,343 sEEG channels. The dataset supports brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. It includes stimulus events and native-space electrode coordinates with anatomical labels.",
-  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes. They were referenced online to a white-matter contact and synchronized via LabStreamingLayer. Participants read 100 Dutch words or sentences aloud from a screen, with a 1 s rest after each trial. The original 2048 Hz recordings were downsampled to 1024 Hz upstream and converted to BrainVision float32 BIDS-iEEG format. Voice audio was omitted.",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset, comprising about 3.5 hours of recordings from 30 epilepsy patients with 3,343 sEEG channels. Participants read Dutch words or sentences aloud during clinical monitoring. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses beyond the motor cortex.",
+  "methods_description": "Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz and downsampled to 1024 Hz by the upstream authors. Patients read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Stimulus labels and electrode coordinates were converted to BIDS events and electrodes files, and the voice audio was omitted for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,7 +37,7 @@
       "term": "speech production"
     },
     {
-      "term": "neuroprosthesis"
+      "term": "speech neuroprosthesis"
     },
     {
       "term": "Epilepsy",
@@ -45,9 +45,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -80,6 +78,11 @@
       "identifier": "10.17605/osf.io/nrgx6",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.82901/nemar.nm000371.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -100,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "40f09e8124f7ae13b7a53bc49aeb2e75fa8ddbaedae342f03283da89b67d6099"
+  "source_hash": "62dcf4bd7cb19ea82a4ef61e18ba5c5ab92dc466c1feceeef876584d6d583473"
 }
