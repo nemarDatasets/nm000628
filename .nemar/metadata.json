@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SpeechTargets",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical sEEG monitoring, totalling about 3.5 hours across more than 3,300 sEEG channels. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses.",
-  "methods_description": "Clinical Micromed SD LTM amplifiers recorded from Dixi Medical Microdeep depth electrodes. Recordings were acquired at 2048 Hz and downsampled upstream to 1024 Hz. Patients read 100 Dutch words or sentences aloud from a screen, and each trial was followed by a 1-s rest. Stimulus labels were run-length encoded into events files, and native-space electrode coordinates with anatomical labels were included. Voice audio was omitted for privacy.",
+  "title": "SpeechTargets: Dataset of Speech Production in intracranial Electroencephalography",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets dataset: stereotactic EEG recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. Recordings were downsampled to 1024 Hz and are provided with stimulus event labels and native-space electrode coordinates with anatomical labels. The dataset supports evaluating brain-wide target locations for intracranial speech neuroprostheses.",
+  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes, referenced online to a white-matter contact. Patients read 100 Dutch words (unique or repeated) or sentences aloud from a screen, with a 1-s rest after each trial. Data were synchronized via LabStreamingLayer and downsampled from 2048 Hz to 1024 Hz. Voice audio was omitted for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,7 +45,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "BIDS"
+      "term": "Speech",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
     }
   ],
   "related_identifiers": [
@@ -95,6 +97,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -103,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "fa1adc09552bd1225b86614c6e17237ce47edcdaeede3e3c62b57d990997d6d9"
+  "source_hash": "3841681f02fae8b07d885980c6d84292c853b5280aa42c9df8d731cc26b43015"
 }
