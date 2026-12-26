@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SpeechTargets",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains recordings from 30 epilepsy patients who read aloud Dutch words or sentences during clinical sEEG monitoring. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. Recordings were downsampled to 1024 Hz and include stimulus events and native-space electrode coordinates with anatomical labels.",
-  "methods_description": "Patients undergoing clinical sEEG monitoring for medication-resistant epilepsy read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz. The original authors downsampled them to 1024 Hz. Recordings were referenced online to a white-matter contact and synchronized via LabStreamingLayer. Participants P01-P10 read unique words, P11-P20 read repeated words, and P21-P30 read unique sentences.",
+  "title": "SpeechTargets: Dataset of Speech Production in intracranial Electroencephalography",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets dataset: stereotactic EEG recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. Recordings were downsampled to 1024 Hz and are provided as continuous BrainVision files with stimulus events and native-space electrode coordinates. The dataset supports brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses.",
+  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes (5-19 shafts per patient), referenced to a white-matter contact. Participants read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Recordings acquired at 2048 Hz were downsampled to 1024 Hz upstream and converted to BIDS-iEEG. Voice audio was omitted.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,19 +28,16 @@
   },
   "keywords": [
     {
-      "term": "stereotactic EEG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereotactic EEG"
     },
     {
       "term": "speech production"
     },
     {
-      "term": "speech neuroprosthesis"
-    },
-    {
-      "term": "brain-computer interface"
+      "term": "neuroprosthesis"
     },
     {
       "term": "Epilepsy",
@@ -48,7 +45,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "reading aloud"
+      "term": "Speech",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
     }
   ],
   "related_identifiers": [
@@ -106,5 +105,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "52dd80166d88d5ad0f23aaaa6774e2d5bc23574ac4a486132573ae162c5afbf9"
+  "source_hash": "f1aca86f0d8e640a93d37558c56685d6890b3968bc4480d1bfa533c5960ab6de"
 }
