@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Dataset of Speech Production in intracranial Electroencephalography",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains continuous recordings from 30 epilepsy patients who read Dutch words or sentences aloud, totalling about 3.5 hours across 3,343 sEEG channels. Recordings were downsampled to 1024 Hz upstream. Native-space electrode coordinates, anatomical labels and stimulus events are included. The first 10 participants (sub-P01 to sub-P10) also appear in the earlier SingleWordProductionDutch-iBIDS dataset (NEMAR nm000371), so they should not be counted twice when the two datasets are combined. The dataset supports evaluating brain-wide target locations for intracranial speech neuroprostheses.",
-  "methods_description": "Native Dutch-speaking patients undergoing clinical sEEG monitoring for medication-resistant epilepsy read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes. They were referenced to a white-matter contact, originally sampled at 2048 Hz, and downsampled to 1024 Hz by the original authors. Voice audio recordings were omitted from this conversion.",
+  "title": "SpeechTargets",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains recordings from 30 epilepsy patients who read aloud Dutch words or sentences during clinical sEEG monitoring. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. Recordings were downsampled to 1024 Hz and include stimulus events and native-space electrode coordinates with anatomical labels.",
+  "methods_description": "Patients undergoing clinical sEEG monitoring for medication-resistant epilepsy read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz. The original authors downsampled them to 1024 Hz. Recordings were referenced online to a white-matter contact and synchronized via LabStreamingLayer. Participants P01-P10 read unique words, P11-P20 read repeated words, and P21-P30 read unique sentences.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,18 +40,15 @@
       "term": "speech neuroprosthesis"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "Epilepsy",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "sEEG"
-    },
-    {
-      "term": "Dutch"
+      "term": "reading aloud"
     }
   ],
   "related_identifiers": [
@@ -109,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "96de714ed82409ee1c95754469e53c5314c77636abbc3ba1c83f0e10e9eb75e6"
+  "source_hash": "52dd80166d88d5ad0f23aaaa6774e2d5bc23574ac4a486132573ae162c5afbf9"
 }
