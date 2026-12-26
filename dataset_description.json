@@ -1,5 +1,5 @@
 {
-  "Name": "SpeechTargets: Dataset of Speech Production in intracranial Electroencephalography",
+  "Name": "Dataset of Speech Production in intracranial Electroencephalography",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
