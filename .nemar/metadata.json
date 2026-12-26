@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpeechTargets",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset, comprising about 3.5 hours of recordings from 30 epilepsy patients with 3,343 sEEG channels. Participants read Dutch words or sentences aloud during clinical monitoring. The data support a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses beyond the motor cortex.",
-  "methods_description": "Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz and downsampled to 1024 Hz by the upstream authors. Patients read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Stimulus labels and electrode coordinates were converted to BIDS events and electrodes files, and the voice audio was omitted for privacy.",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset, containing recordings from 30 patients with medication-resistant epilepsy who read Dutch words or sentences aloud. The recordings total about 3.5 hours across 3,343 sEEG channels and were downsampled to 1024 Hz. The dataset supports a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. Voice audio is omitted for privacy.",
+  "methods_description": "Neural signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes (5-19 shafts per patient) at 2048 Hz, referenced to a white-matter contact, and downsampled to 1024 Hz by the original authors. Participants read 100 Dutch words (unique or repeated) or sentences aloud from a screen, with a 1-s rest after each trial. Stimulus labels were run-length encoded into events files, and electrode coordinates with anatomical labels were converted to BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -46,6 +46,9 @@
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -103,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "62dcf4bd7cb19ea82a4ef61e18ba5c5ab92dc466c1feceeef876584d6d583473"
+  "source_hash": "b5c5a49517badbf07b4b2ad9fdef884605ca6a206721a4476b87b04fce57c3e0"
 }
