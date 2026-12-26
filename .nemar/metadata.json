@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Dataset of Speech Production in intracranial Electroencephalography",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset. It contains recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical sEEG monitoring. The recordings total about 3.5 hours across 3,343 sEEG channels, with native-space electrode coordinates and anatomical labels. The data accompany a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses.",
-  "methods_description": "Native Dutch-speaking patients with medication-resistant epilepsy read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz, referenced to a white-matter contact. The upstream authors downsampled the recordings to 1024 Hz. They were then converted to BrainVision float32 BIDS-iEEG, with stimulus events run-length encoded and voice audio omitted.",
+  "title": "SpeechTargets",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets stereotactic EEG dataset, comprising recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. The data include continuous 1024 Hz sEEG recordings, stimulus events, and native-space electrode coordinates with anatomical labels. The dataset supports a brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses beyond the motor cortex.",
+  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes (5-19 shafts per patient), referenced to a white-matter contact. Recordings were acquired at 2048 Hz and downsampled to 1024 Hz by the original authors. Participants read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Stimulus labels were run-length encoded into events files, and voice audio was omitted for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,16 +28,16 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "stereotactic EEG"
     },
     {
-      "term": "stereotactic EEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "speech production"
     },
     {
-      "term": "speech neuroprosthesis"
+      "term": "neuroprosthesis"
     },
     {
       "term": "Epilepsy",
@@ -45,7 +45,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Dutch language"
+      "term": "reading aloud"
     }
   ],
   "related_identifiers": [
@@ -103,5 +103,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "96de714ed82409ee1c95754469e53c5314c77636abbc3ba1c83f0e10e9eb75e6"
+  "source_hash": "b5c5a49517badbf07b4b2ad9fdef884605ca6a206721a4476b87b04fce57c3e0"
 }
