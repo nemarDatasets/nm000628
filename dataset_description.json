@@ -1,5 +1,5 @@
 {
-  "Name": "Dataset of Speech Production in intracranial Electroencephalography",
+  "Name": "SpeechTargets",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -37,7 +37,7 @@
     }
   ],
   "Acknowledgements": "BIDS-iEEG conversion of the SpeechTargets dataset (OSF project ak3dp, https://doi.org/10.17605/osf.io/ak3dp) collected at Maastricht University Medical Center and Epilepsy Center Kempenhaeghe.",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
     "All participants joined the study voluntarily and signed written informed consent. The study has been approved by the Institutional Review Boards of both Maastricht Unviversity (METC 2018-0451) and Epilepsy Center Kempenhaeghe."
   ]

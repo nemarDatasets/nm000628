@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Set the dataset Name and README heading to SpeechTargets, the title of the OSF source project ak3dp. The heading had briefly carried the title of the earlier 10-participant release (OSF nrgx6).
+  - No recording changed.
+
 1.0.6	2026-12-25
   - Restored the dataset Name and README heading to SpeechTargets, the title of the OSF source deposit.
   - Recorded the OSF last-modified date as the SourceDatasets Version and added a Source section to the README, because OSF assigns the project no version number.
