@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "SpeechTargets: Dataset of Speech Production in intracranial Electroencephalography",
-  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets dataset: stereotactic EEG recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. Recordings were downsampled to 1024 Hz and are provided as continuous BrainVision files with stimulus events and native-space electrode coordinates. The dataset supports brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses.",
-  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes (5-19 shafts per patient), referenced to a white-matter contact. Participants read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Recordings acquired at 2048 Hz were downsampled to 1024 Hz upstream and converted to BIDS-iEEG. Voice audio was omitted.",
+  "title": "Dataset of Speech Production in intracranial Electroencephalography",
+  "description": "A derivative BIDS-iEEG conversion of the SpeechTargets stereotactic EEG (sEEG) dataset. It contains recordings from 30 native Dutch-speaking epilepsy patients who read Dutch words or sentences aloud during clinical sEEG monitoring. The data were downsampled to 1024 Hz by the upstream authors and contain 3,343 sEEG channels in total across all participants. Participants sub-P01 to sub-P10 were previously released in the 2022 single-word production dataset. The data accompany a Cell Reports study evaluating brain-wide target locations for intracranial speech neuroprostheses.",
+  "methods_description": "Neural signals were recorded with one or two 64-channel Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes. They were referenced to a white-matter contact and originally sampled at 2048 Hz, then downsampled to 1024 Hz by the upstream authors. Participants read 100 Dutch words or sentences aloud from a screen, with a 1-s rest after each trial. Stimulus labels were run-length encoded into events files, and native-space electrode coordinates were converted to BIDS format. Voice audio was omitted for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,7 +37,10 @@
       "term": "speech production"
     },
     {
-      "term": "neuroprosthesis"
+      "term": "speech neuroprosthesis"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "Epilepsy",
@@ -45,9 +48,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Speech",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013060"
+      "term": "Dutch language"
     }
   ],
   "related_identifiers": [
@@ -105,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f1aca86f0d8e640a93d37558c56685d6890b3968bc4480d1bfa533c5960ab6de"
+  "source_hash": "51a05f01a47e305b6d0cd3bbeb7029b35d3adf09c517a4a25ad6941feba2c87e"
 }
