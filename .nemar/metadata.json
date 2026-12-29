@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SpeechTargets: Dataset of Speech Production in intracranial Electroencephalography",
-  "description": "Derivative BIDS-iEEG conversion of the SpeechTargets dataset, which contains stereotactic EEG recordings from 30 epilepsy patients reading Dutch words and sentences aloud. Recordings were downsampled to 1024 Hz and cover about 3.5 hours across more than 3,300 sEEG channels. The dataset supports brain-wide evaluation of candidate target locations for intracranial speech neuroprostheses. Voice audio is omitted for privacy.",
-  "methods_description": "Native Dutch-speaking patients undergoing clinical sEEG monitoring for medication-resistant epilepsy read 100 Dutch words or sentences aloud from a screen. Signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz, then downsampled to 1024 Hz by the original authors. Stimulus labels and electrode coordinates were converted into BIDS-iEEG with BrainVision files.",
+  "description": "A BIDS-iEEG derivative conversion of the SpeechTargets dataset, containing stereotactic EEG recordings from 30 epilepsy patients who read Dutch words or sentences aloud during clinical monitoring. Recordings total about 3.5 hours across 3,343 sEEG channels, with stimulus events and native-space electrode coordinates with anatomical labels. The dataset supports evaluating brain-wide target locations for intracranial speech neuroprostheses.",
+  "methods_description": "Neural signals were recorded with Micromed SD LTM amplifiers from Dixi Medical Microdeep depth electrodes at 2048 Hz, referenced to a white-matter contact, and downsampled to 1024 Hz by the original authors. Participants read 100 Dutch words or sentences aloud from a screen, each followed by a 1-s rest. Stimulus labels were run-length encoded into events files, and the data were converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,7 +45,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "reading aloud"
+      "term": "Dutch language"
     }
   ],
   "related_identifiers": [
@@ -104,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9ea8f28a5334261c3b13a3eecce18b9c92af03d1ca762c6579bb96597a7c5705"
+  "source_hash": "79f8c8faba076c35679a4cce345f1ffab6f60dc45fc4daaf12c547f7faeca35b"
 }
