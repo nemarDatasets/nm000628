@@ -1,134 +1,134 @@
-name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	description
-LFA1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFA2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFA3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFA4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFB7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LFC9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LO6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-LT14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RA1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RA2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RA3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RA4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RA5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RF18	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RH1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RH2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RH6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RH7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RH8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-MKR1+	TRIG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
-RM4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RM10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RO2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RO3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RO4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RP17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-EKG+	ECG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
-RT6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RT14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RW12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-RY17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved
-PULS+	MISC	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
-BEAT+	MISC	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
-SpO2+	MISC	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
-MKR2+	TRIG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	description	status_description
+LFA1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFA2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFA3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFA4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFB7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LFC9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LO6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+LT14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RA1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RA2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RA3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RA4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RA5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RF18	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RH1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RH2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RH6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RH7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RH8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+MKR1+	TRIG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	n/a
+RM4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RM10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RO2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RO3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RO4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RP17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT1	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+EKG+	ECG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	n/a
+RT6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RT14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RW12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY2	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY3	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY4	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY5	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY6	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY7	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY8	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY9	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY10	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY11	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY12	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY13	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY14	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY15	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY16	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+RY17	SEEG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved	n/a
+PULS+	MISC	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	n/a
+BEAT+	MISC	n/a	n/a	n/a	1024.0	bad	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	Constant for the whole recording (every sample is 0)
+SpO2+	MISC	n/a	n/a	n/a	1024.0	bad	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	Constant for the whole recording (every sample is 0)
+MKR2+	TRIG	n/a	n/a	n/a	1024.0	good	contact label as released; physical units unspecified in source; numerical scale preserved; auxiliary channel retained (not a neural voltage channel)	n/a
