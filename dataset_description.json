@@ -40,5 +40,6 @@
   "Version": "1.0.10",
   "EthicsApprovals": [
     "All participants joined the study voluntarily and signed written informed consent. The study has been approved by the Institutional Review Boards of both Maastricht Unviversity (METC 2018-0451) and Epilepsy Center Kempenhaeghe."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000628"
 }
